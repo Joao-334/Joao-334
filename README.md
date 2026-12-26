@@ -4,7 +4,7 @@
 
 ### Full Stack Software Engineer · .NET & Angular · Microservices
 
-Building maintainable software for complex business processes — from domain modeling and backend services to intuitive user interfaces.
+Full stack development with a focus on software architecture and distributed systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-cavoli/)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joao-334)
@@ -15,36 +15,23 @@ Building maintainable software for complex business processes — from domain mo
 
 ## About me
 
-I'm a Brazilian full stack developer focused on translating complex business requirements into reliable, maintainable applications. I currently work at **Sicoob Credicitrus**, in cooperative financial services, with **C#, .NET, Angular, SQL Server, Docker, Kubernetes, and microservices**. My engineering approach emphasizes **Test-Driven Development (TDD), SOLID, and maintainable software design**.
+I'm a software developer from Brazil, currently working at **Sicoob Credicitrus**. My main stack is C#, .NET, Angular and SQL Server.
 
-I enjoy working across the entire delivery process: understanding the domain, designing APIs and data models, implementing business rules, integrating services, and improving the end-user experience. My approach is guided by **Domain-Driven Design (DDD), SOLID principles, separation of concerns, and pragmatic engineering trade-offs**.
+I'm particularly interested in software architecture, distributed systems and automated testing. I like working on business logic and finding ways to keep code simple, testable and easy to maintain.
 
-I also have experience with **PHP, Laravel, JavaScript/TypeScript, and web development**, which helps me adapt to different products and technology stacks.
+## Professional experience
 
-## What I work on
+### Sicoob Credicitrus (Current)
 
-- **Enterprise platforms:** domain-rich workflows for CRM, operations, healthcare administration, and financial processes.
-- **Backend engineering:** REST APIs, application services, validation, authorization, persistence, and integrations.
-- **Frontend engineering:** interactive web applications with Angular, Blazor, and component-based UI.
-- **Software architecture:** domain models, aggregates, repositories, unit of work, and maintainable boundaries.
-- **Distributed systems & quality:** microservices, Docker, Kubernetes, automated testing and TDD.
-- **Data & messaging:** relational data with SQL Server and EF Core; asynchronous integration patterns with RabbitMQ.
+I work on applications for the financial services sector, using C# and SQL Server on the backend and Angular on the frontend. I also work with microservices, Docker and Kubernetes, following TDD and SOLID principles.
 
-> I value clear domain models, readable code, predictable behavior, and interfaces that make complex workflows easier to use.
+### Upside Solutions
 
-## Experience at a glance
+I worked on enterprise applications for healthcare, CRM and financial management using ASP.NET Core, Blazor, Entity Framework Core and SQL Server.
 
-### Sicoob Credicitrus — Current
-**Financial services / cooperative banking**
+My work included REST APIs, business rules, domain modeling with DDD, reusable UI components and asynchronous integrations with RabbitMQ.
 
-Working on software in the cooperative financial services sector, using C# and SQL Server for backend development and Angular for frontend applications. My day-to-day engineering experience includes microservices, containerization with Docker, Kubernetes, and quality-focused practices such as TDD and SOLID.
-
-### Upside Solutions — Previous
-**Enterprise software / business process management**
-
-Experience developing full stack business applications using the .NET ecosystem, including ASP.NET Core, Blazor, SQL Server, and enterprise integration patterns. Work spans domain-driven workflows, business rules, APIs, data persistence, and user-facing applications, with exposure to CRM, healthcare administration, and finance.
-
-*Some professional work is proprietary; descriptions here focus on engineering practices and business domains rather than confidential implementation details.*
+I also have experience with PHP, Laravel, JavaScript and TypeScript.
 
 ## Tech stack
 
@@ -94,22 +81,13 @@ Experience developing full stack business applications using the .NET ecosystem,
 | [Laravel Series Manager](https://github.com/Joao-334/Laravel-Controle-de-series) | PHP / Laravel web application |
 | [Laravel Series API](https://github.com/Joao-334/Laravel-Controle-De-Series-API) | API development in Laravel |
 
-These repositories reflect different stages of my development journey; my current professional focus is enterprise .NET and Angular applications, microservices, and software quality.
-
-## Engineering principles
-
-```text
-Understand the domain → Design clear boundaries → Build and test
-                  → Integrate reliably → Improve continuously
-```
-
-**Currently exploring:** stronger domain modeling, maintainable architecture, developer experience, and meaningful uses of AI in software engineering.
+These are some of my earlier public projects. Most of my recent work has been in private enterprise applications.
 
 ---
 
 <div align="center">
 
-**Let's connect and exchange ideas about software engineering.**
+**Find me on LinkedIn**
 
 [LinkedIn](https://www.linkedin.com/in/joao-cavoli/) · [GitHub](https://github.com/Joao-334)
 

@@ -1,6 +1,6 @@
-# LinkedIn profile refresh — English copy
+# LinkedIn profile (English)
 
-> Editorial draft. Not published to LinkedIn. Verify exact titles, dates, duties and measurable achievements before applying. Current employment and technical stack at Sicoob Credicitrus confirmed by João.
+> Draft for LinkedIn. Keep your official job titles and employment dates.
 
 ## Headline
 
@@ -8,39 +8,26 @@ Full Stack Software Engineer | C# · .NET · Angular · SQL Server | Microservic
 
 ## About
 
-I’m a full stack software engineer focused on building reliable, maintainable applications for complex business domains.
+I'm a full stack software developer currently working at Sicoob Credicitrus in the financial services sector.
 
-I currently work at Sicoob Credicitrus in cooperative financial services, using C#, .NET, Angular, and SQL Server. My day-to-day work involves microservices, Docker, Kubernetes, and engineering practices such as Test-Driven Development (TDD) and SOLID. I work across the software lifecycle — from understanding requirements and modeling business rules to designing APIs, integrating systems, and delivering user-facing features.
+I work mainly with C#, .NET, Angular and SQL Server. My current work also involves microservices, Docker and Kubernetes. I use TDD and SOLID principles in my day-to-day development.
 
-I enjoy engineering challenges that require more than writing code: making domain complexity manageable, setting clear architectural boundaries, improving data consistency, and building intuitive workflows. I apply Domain-Driven Design (DDD), SOLID principles, and pragmatic software architecture to create solutions that can evolve with the business.
+Before joining Sicoob, I worked at Upside Solutions on enterprise applications for healthcare, CRM and financial management. There, I worked with ASP.NET Core, Blazor, Entity Framework Core and RabbitMQ, with a focus on domain modeling and DDD.
 
-My previous experience at Upside Solutions includes ASP.NET Core, Blazor, Entity Framework Core, domain-driven enterprise applications, and integrations. My broader background includes PHP, Laravel, JavaScript, and TypeScript. This broader perspective helps me collaborate across teams and select tools based on the problem rather than the trend.
+I also have experience with PHP, Laravel, JavaScript and TypeScript. I'm especially interested in software architecture, distributed systems and automated testing.
 
-Areas of interest: backend engineering, distributed systems, enterprise applications, software architecture, and developer productivity.
+## Experience: Sicoob Credicitrus (Current)
 
-I’m always open to exchanging ideas about software engineering and meaningful technical challenges.
+- Develop and maintain financial services applications using C#, .NET, Angular and SQL Server.
+- Work with microservices and containerized applications using Docker and Kubernetes.
+- Apply TDD and SOLID principles to backend and frontend development.
 
-## Experience — Sicoob Credicitrus (Current)
+## Experience: Upside Solutions
 
-**Keep your official job title and employment dates.**
-
-- Work on software solutions in the cooperative financial services sector using C#, .NET, Angular, and SQL Server.
-- Develop and maintain applications within a microservices architecture.
-- Work with Docker and Kubernetes in containerized application environments.
-- Apply Test-Driven Development (TDD), SOLID principles, and software engineering best practices to promote maintainability, testability, and reliability.
-- Contribute across backend and frontend development, with an emphasis on clear architecture and software quality.
-
-## Experience — Upside Solutions (Previous)
-
-**Suggested role label: Full Stack Developer (confirm exact contract title)**
-
-- Developed and evolved enterprise applications with C#, ASP.NET Core, Blazor, Entity Framework Core, and SQL Server.
-- Translated complex business workflows into application services, domain models, APIs, and reusable UI components.
-- Worked with domain-oriented design patterns, including aggregates, repositories, and unit-of-work boundaries, to keep business rules cohesive.
-- Contributed to workflows related to CRM, healthcare administration, financial operations, and enterprise integrations.
-- Addressed data mapping, validation, permissions, messaging, and maintainability challenges in business-critical systems.
-
-**To strengthen this section later:** add one or two verified, nonconfidential achievements (e.g., performance improvements, reduced manual operations, number of modules delivered, integration reliability).
+- Developed enterprise applications for healthcare, CRM and financial management using ASP.NET Core, Blazor and SQL Server.
+- Implemented REST APIs, business rules and reusable UI components.
+- Applied DDD, repository and unit of work patterns with Entity Framework Core.
+- Worked with RabbitMQ for asynchronous integrations.
 
 ## Skills to prioritize
 

@@ -1,26 +1,36 @@
 # LinkedIn profile refresh — English copy
 
-> Editorial draft. Not published to LinkedIn. Verify exact titles, dates, duties and measurable achievements before applying. The public LinkedIn page confirms Sicoob Credicitrus but does not expose sufficient details to describe its projects accurately.
+> Editorial draft. Not published to LinkedIn. Verify exact titles, dates, duties and measurable achievements before applying. Current employment and technical stack at Sicoob Credicitrus confirmed by João.
 
 ## Headline
 
-Full Stack Software Engineer | C# · .NET · ASP.NET Core · Blazor | DDD & Software Architecture | Enterprise Applications
+Full Stack Software Engineer | C# · .NET · Angular · SQL Server | Microservices · Docker · Kubernetes | TDD & SOLID
 
 ## About
 
 I’m a full stack software engineer focused on building reliable, maintainable applications for complex business domains.
 
-My strongest experience is in the .NET ecosystem, working with C#, ASP.NET Core, Blazor, Entity Framework Core, and SQL Server. I work across the software lifecycle — from understanding requirements and modeling business rules to designing APIs, integrating systems, and delivering user-facing features.
+I currently work at Sicoob Credicitrus in cooperative financial services, using C#, .NET, Angular, and SQL Server. My day-to-day work involves microservices, Docker, Kubernetes, and engineering practices such as Test-Driven Development (TDD) and SOLID. I work across the software lifecycle — from understanding requirements and modeling business rules to designing APIs, integrating systems, and delivering user-facing features.
 
 I enjoy engineering challenges that require more than writing code: making domain complexity manageable, setting clear architectural boundaries, improving data consistency, and building intuitive workflows. I apply Domain-Driven Design (DDD), SOLID principles, and pragmatic software architecture to create solutions that can evolve with the business.
 
-My background also includes PHP, Laravel, JavaScript, TypeScript, and modern web development. This broader perspective helps me collaborate across teams and select tools based on the problem rather than the trend.
+My previous experience at Upside Solutions includes ASP.NET Core, Blazor, Entity Framework Core, domain-driven enterprise applications, and integrations. My broader background includes PHP, Laravel, JavaScript, and TypeScript. This broader perspective helps me collaborate across teams and select tools based on the problem rather than the trend.
 
 Areas of interest: backend engineering, distributed systems, enterprise applications, software architecture, and developer productivity.
 
 I’m always open to exchanging ideas about software engineering and meaningful technical challenges.
 
-## Experience — Upside Solutions
+## Experience — Sicoob Credicitrus (Current)
+
+**Keep your official job title and employment dates.**
+
+- Work on software solutions in the cooperative financial services sector using C#, .NET, Angular, and SQL Server.
+- Develop and maintain applications within a microservices architecture.
+- Work with Docker and Kubernetes in containerized application environments.
+- Apply Test-Driven Development (TDD), SOLID principles, and software engineering best practices to promote maintainability, testability, and reliability.
+- Contribute across backend and frontend development, with an emphasis on clear architecture and software quality.
+
+## Experience — Upside Solutions (Previous)
 
 **Suggested role label: Full Stack Developer (confirm exact contract title)**
 
@@ -32,22 +42,9 @@ I’m always open to exchanging ideas about software engineering and meaningful 
 
 **To strengthen this section later:** add one or two verified, nonconfidential achievements (e.g., performance improvements, reduced manual operations, number of modules delivered, integration reliability).
 
-## Experience — Sicoob Credicitrus
-
-**Insert verified exact job title, employment dates and responsibilities.**
-
-Sicoob Credicitrus operates in cooperative financial services, a domain where security, reliability, and clear processes are essential.
-
-Suggested structure once duties are confirmed:
-- Built or maintained [specific system or domain] using [verified technology].
-- Collaborated with [teams/stakeholders] to deliver [feature or business process].
-- Improved [reliability, process, performance or user experience] through [specific action and verified outcome].
-
-Do not present these placeholders as completed work without checking.
-
 ## Skills to prioritize
 
-C# · .NET · ASP.NET Core · Blazor · Entity Framework Core · SQL Server · REST APIs · Domain-Driven Design (DDD) · SOLID · Software Architecture · RabbitMQ · JavaScript · TypeScript · Git · PHP · Laravel
+C# · .NET · Angular · SQL Server · Microservices · Docker · Kubernetes · Test-Driven Development (TDD) · SOLID · Software Architecture · ASP.NET Core · REST APIs · Domain-Driven Design (DDD) · Entity Framework Core · Blazor · RabbitMQ · TypeScript · JavaScript · Git · PHP · Laravel
 
 ## Featured section
 

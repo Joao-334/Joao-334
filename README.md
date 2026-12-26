@@ -2,7 +2,7 @@
 
 # Hi, I'm João Felipe Cavoli 👋
 
-### Full Stack Software Engineer · .NET & Blazor · Enterprise Applications
+### Full Stack Software Engineer · .NET & Angular · Microservices
 
 Building maintainable software for complex business processes — from domain modeling and backend services to intuitive user interfaces.
 
@@ -15,7 +15,7 @@ Building maintainable software for complex business processes — from domain mo
 
 ## About me
 
-I'm a Brazilian full stack developer focused on translating complex business requirements into reliable, maintainable applications. My recent work centers on the **.NET ecosystem**, with **C#, ASP.NET Core, Blazor, Entity Framework Core, and SQL Server**.
+I'm a Brazilian full stack developer focused on translating complex business requirements into reliable, maintainable applications. I currently work at **Sicoob Credicitrus**, in cooperative financial services, with **C#, .NET, Angular, SQL Server, Docker, Kubernetes, and microservices**. My engineering approach emphasizes **Test-Driven Development (TDD), SOLID, and maintainable software design**.
 
 I enjoy working across the entire delivery process: understanding the domain, designing APIs and data models, implementing business rules, integrating services, and improving the end-user experience. My approach is guided by **Domain-Driven Design (DDD), SOLID principles, separation of concerns, and pragmatic engineering trade-offs**.
 
@@ -25,20 +25,21 @@ I also have experience with **PHP, Laravel, JavaScript/TypeScript, and web devel
 
 - **Enterprise platforms:** domain-rich workflows for CRM, operations, healthcare administration, and financial processes.
 - **Backend engineering:** REST APIs, application services, validation, authorization, persistence, and integrations.
-- **Frontend engineering:** interactive web applications with Blazor and component-based UI.
+- **Frontend engineering:** interactive web applications with Angular, Blazor, and component-based UI.
 - **Software architecture:** domain models, aggregates, repositories, unit of work, and maintainable boundaries.
+- **Distributed systems & quality:** microservices, Docker, Kubernetes, automated testing and TDD.
 - **Data & messaging:** relational data with SQL Server and EF Core; asynchronous integration patterns with RabbitMQ.
 
 > I value clear domain models, readable code, predictable behavior, and interfaces that make complex workflows easier to use.
 
 ## Experience at a glance
 
-### Sicoob Credicitrus
+### Sicoob Credicitrus — Current
 **Financial services / cooperative banking**
 
-My professional profile lists experience at Sicoob Credicitrus. This adds exposure to a domain where reliability, data consistency, and thoughtful software design matter. Specific responsibilities, dates, and outcomes are best described once verified.
+Working on software in the cooperative financial services sector, using C# and SQL Server for backend development and Angular for frontend applications. My day-to-day engineering experience includes microservices, containerization with Docker, Kubernetes, and quality-focused practices such as TDD and SOLID.
 
-### Upside Solutions
+### Upside Solutions — Previous
 **Enterprise software / business process management**
 
 Experience developing full stack business applications using the .NET ecosystem, including ASP.NET Core, Blazor, SQL Server, and enterprise integration patterns. Work spans domain-driven workflows, business rules, APIs, data persistence, and user-facing applications, with exposure to CRM, healthcare administration, and finance.
@@ -59,11 +60,21 @@ Experience developing full stack business applications using the .NET ecosystem,
 
 **Frontend**
 
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Cloud-native & Quality**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-334155?style=flat-square)
+![TDD](https://img.shields.io/badge/TDD-334155?style=flat-square)
+![SOLID](https://img.shields.io/badge/SOLID-334155?style=flat-square)
 
 **Data & Tooling**
 
@@ -83,7 +94,7 @@ Experience developing full stack business applications using the .NET ecosystem,
 | [Laravel Series Manager](https://github.com/Joao-334/Laravel-Controle-de-series) | PHP / Laravel web application |
 | [Laravel Series API](https://github.com/Joao-334/Laravel-Controle-De-Series-API) | API development in Laravel |
 
-These repositories reflect different stages of my development journey; my current professional focus is enterprise-grade .NET applications.
+These repositories reflect different stages of my development journey; my current professional focus is enterprise .NET and Angular applications, microservices, and software quality.
 
 ## Engineering principles
 
